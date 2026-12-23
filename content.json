@@ -1,0 +1,645 @@
+{
+ "site": {
+  "email": "contact@zukaeducare.com",
+  "address": "Dhanmondi, Dhaka-1207, Bangladesh",
+  "tag": {
+   "en": "Your guide to studying in South Korea.",
+   "bn": "দক্ষিণ কোরিয়ায় পড়াশোনার আপনার বিশ্বস্ত গাইড।",
+   "ko": "한국 유학을 위한 믿을 수 있는 안내자."
+  },
+  "disc": {
+   "en": "We do not guarantee admission or visa approval. Final decisions are made by universities and Korean authorities.",
+   "bn": "আমরা ভর্তি বা ভিসার নিশ্চয়তা দিই না। চূড়ান্ত সিদ্ধান্ত ইউনিভার্সিটি ও কোরিয়ান কর্তৃপক্ষের।",
+   "ko": "입학 및 비자 승인은 보장하지 않으며 최종 결정은 대학과 한국 당국이 합니다."
+  }
+ },
+ "ui": {
+  "home": {
+   "en": "Home",
+   "bn": "হোম",
+   "ko": "홈"
+  },
+  "study": {
+   "en": "Study in Korea",
+   "bn": "কোরিয়ায় পড়াশোনা",
+   "ko": "한국 유학"
+  },
+  "lang": {
+   "en": "Language Program",
+   "bn": "ভাষা কোর্স",
+   "ko": "어학연수"
+  },
+  "apply": {
+   "en": "Application Process",
+   "bn": "আবেদন প্রক্রিয়া",
+   "ko": "지원 절차"
+  },
+  "about": {
+   "en": "About Us",
+   "bn": "আমাদের সম্পর্কে",
+   "ko": "회사 소개"
+  },
+  "faq": {
+   "en": "FAQ",
+   "bn": "জিজ্ঞাসা",
+   "ko": "자주 묻는 질문"
+  },
+  "contact": {
+   "en": "Contact Us",
+   "bn": "যোগাযোগ",
+   "ko": "문의하기"
+  },
+  "tourist": {
+   "en": "Tourist Visa",
+   "bn": "ট্যুরিস্ট ভিসা",
+   "ko": "관광 비자"
+  },
+  "talk": {
+   "en": "Talk to our representative",
+   "bn": "আমাদের প্রতিনিধির সাথে কথা বলুন",
+   "ko": "상담원과 대화하기"
+  },
+  "free": {
+   "en": "File opening: FREE",
+   "bn": "ফাইল ওপেনিং: ফ্রি",
+   "ko": "파일 오픈: 무료"
+  },
+  "programs": {
+   "en": "Choose your program",
+   "bn": "আপনার প্রোগ্রাম বেছে নিন",
+   "ko": "프로그램 선택"
+  },
+  "nologo": {
+   "en": "We work with many Korean universities. We are not an official representative of any university unless stated in writing.",
+   "bn": "আমরা অনেক কোরিয়ান ইউনিভার্সিটির সাথে কাজ করি। লিখিতভাবে উল্লেখ না থাকলে আমরা কোনো ইউনিভার্সিটির অফিসিয়াল প্রতিনিধি নই।",
+   "ko": "여러 한국 대학과 협력하지만, 서면으로 명시되지 않는 한 특정 대학의 공식 대리인은 아닙니다."
+  },
+  "intake": {
+   "en": "Intake months",
+   "bn": "কোন মাসে intake",
+   "ko": "입학 시기"
+  },
+  "deadline": {
+   "en": "Application deadline",
+   "bn": "আবেদনের শেষ সময়",
+   "ko": "지원 마감"
+  },
+  "elig": {
+   "en": "Who can apply",
+   "bn": "কারা আবেদন করতে পারবে",
+   "ko": "지원 자격"
+  },
+  "bank": {
+   "en": "Bank statement",
+   "bn": "ব্যাংক স্টেটমেন্ট",
+   "ko": "은행 잔고증명"
+  },
+  "docs": {
+   "en": "Documents you must submit",
+   "bn": "যে ডকুমেন্টগুলো জমা দিতে হবে",
+   "ko": "제출 서류"
+  },
+  "att": {
+   "en": "Apostille and translation (attestation)",
+   "bn": "Apostille, ট্রান্সলেশন ও নোটারী",
+   "ko": "아포스티유 및 번역 공증"
+  },
+  "cost": {
+   "en": "Cost estimate",
+   "bn": "খরচের আনুমানিক ধারণা",
+   "ko": "예상 비용"
+  },
+  "tips": {
+   "en": "Common mistakes",
+   "bn": "সাধারণ ভুল",
+   "ko": "자주 하는 실수"
+  },
+  "confirm": {
+   "en": "These are general estimates. Exact figures differ by university and change every intake. Confirm with us before you pay anything.",
+   "bn": "এগুলো সাধারণ আনুমানিক তথ্য। সঠিক অঙ্ক ইউনিভার্সিটি ভেদে আলাদা এবং প্রতি intake-এ বদলায়। কিছু পরিশোধের আগে আমাদের কাছ থেকে নিশ্চিত হয়ে নিন।",
+   "ko": "일반적인 예상 정보이며 대학과 학기에 따라 다릅니다. 결제 전 반드시 확인하세요."
+  },
+  "upd": {
+   "en": "Last updated",
+   "bn": "সর্বশেষ আপডেট",
+   "ko": "최종 업데이트"
+  },
+  "name": {
+   "en": "Your name",
+   "bn": "আপনার নাম",
+   "ko": "이름"
+  },
+  "phone": {
+   "en": "Phone / WhatsApp",
+   "bn": "ফোন / হোয়াটসঅ্যাপ",
+   "ko": "전화번호"
+  },
+  "msg": {
+   "en": "Your question",
+   "bn": "আপনার প্রশ্ন",
+   "ko": "문의 내용"
+  },
+  "send": {
+   "en": "Send on WhatsApp",
+   "bn": "হোয়াটসঅ্যাপে পাঠান",
+   "ko": "WhatsApp으로 보내기"
+  }
+ },
+ "home": {
+  "title": {
+   "en": "Study in South Korea, step by step.",
+   "bn": "দক্ষিণ কোরিয়ায় পড়াশোনা, ধাপে ধাপে।",
+   "ko": "한국 유학, 단계별로 쉽게."
+  },
+  "sub": {
+   "en": "Clear guides on intakes, deadlines, bank statements and documents. Free file opening and real counselling from Dhaka.",
+   "bn": "Intake, deadline, ব্যাংক স্টেটমেন্ট ও ডকুমেন্টের পরিষ্কার গাইড। ফ্রি ফাইল ওপেনিং এবং ঢাকা থেকে সরাসরি কাউন্সেলিং।",
+   "ko": "입학 시기, 마감, 잔고증명, 서류를 알기 쉽게 안내합니다. 파일 오픈 무료."
+  },
+  "whyT": {
+   "en": "Why students choose Zuka EduCare",
+   "bn": "কেন শিক্ষার্থীরা Zuka EduCare বেছে নেয়",
+   "ko": "Zuka EduCare를 선택하는 이유"
+  },
+  "why": [
+   {
+    "t": {
+     "en": "Free file opening",
+     "bn": "ফ্রি ফাইল ওপেনিং",
+     "ko": "무료 파일 오픈"
+    },
+    "d": {
+     "en": "No fee to start. University fees and document costs are explained upfront.",
+     "bn": "শুরু করতে কোনো ফি নেই। ইউনিভার্সিটি ফি ও ডকুমেন্ট খরচ শুরুতেই জানানো হয়।",
+     "ko": "시작 비용은 없으며 대학 및 서류 비용은 미리 안내합니다."
+    }
+   },
+   {
+    "t": {
+     "en": "Many universities",
+     "bn": "অনেক ইউনিভার্সিটি",
+     "ko": "다양한 대학"
+    },
+    "d": {
+     "en": "We work with many Korean universities, so we can match your result to the right one.",
+     "bn": "অনেক কোরিয়ান ইউনিভার্সিটির সাথে কাজ করি, তাই আপনার রেজাল্ট অনুযায়ী সঠিকটি বেছে দিতে পারি।",
+     "ko": "다양한 대학과 협력하여 성적에 맞는 대학을 찾아드립니다."
+    }
+   },
+   {
+    "t": {
+     "en": "Honest guidance",
+     "bn": "সৎ পরামর্শ",
+     "ko": "정직한 상담"
+    },
+    "d": {
+     "en": "We never promise admission or visa approval. We tell you the real chances.",
+     "bn": "ভর্তি বা ভিসার মিথ্যা আশ্বাস দিই না। বাস্তব সম্ভাবনা জানাই।",
+     "ko": "입학이나 비자를 약속하지 않고 현실적으로 안내합니다."
+    }
+   }
+  ],
+  "dreamT": {
+   "en": "Have a dream university?",
+   "bn": "স্বপ্নের ইউনিভার্সিটি আছে?",
+   "ko": "가고 싶은 대학이 있나요?"
+  },
+  "dream": {
+   "en": "Tell us the university you want. We check your results and apply there for you. If your results do not fit, we show you better-matched universities, and we apply to another one only if you agree.",
+   "bn": "আপনার পছন্দের ইউনিভার্সিটির নাম বলুন। আমরা রেজাল্ট যাচাই করে সেখানে আবেদন করে দেব। রেজাল্ট না মিললে আপনাকে উপযুক্ত অন্য ইউনিভার্সিটি দেখাব, এবং আপনি রাজি হলে তবেই সেখানে আবেদন করব।",
+   "ko": "원하는 대학을 알려주시면 성적을 확인하고 지원해 드립니다. 맞지 않으면 더 적합한 대학을 제안하며 동의하시는 경우에만 지원합니다."
+  },
+  "unis": [
+   "Ajou University",
+   "Kyungsung University",
+   "Korea University",
+   "Yonsei University",
+   "Hanyang University"
+  ],
+  "more": {
+   "en": "and more",
+   "bn": "এবং আরও অনেক",
+   "ko": "외 다수"
+  }
+ },
+ "about": {
+  "title": {
+   "en": "About Zuka EduCare",
+   "bn": "Zuka EduCare সম্পর্কে",
+   "ko": "Zuka EduCare 소개"
+  },
+  "body": {
+   "en": "Zuka EduCare is an education consultancy in Dhanmondi, Dhaka. We help Bangladeshi students choose a Korean university, prepare documents and apply, with clear information at every step.",
+   "bn": "Zuka EduCare ধানমন্ডি, ঢাকার একটি এডুকেশন কনসালটেন্সি। আমরা বাংলাদেশি শিক্ষার্থীদের কোরিয়ান ইউনিভার্সিটি বাছাই, ডকুমেন্ট প্রস্তুত ও আবেদনে প্রতিটি ধাপে পরিষ্কার তথ্য দিয়ে সাহায্য করি।",
+   "ko": "Zuka EduCare는 다카 단몬디에 있는 유학 상담 기관으로, 방글라데시 학생의 한국 대학 지원을 돕습니다."
+  },
+  "note": {
+   "en": "We provide counselling and application support. Admission and visa decisions are made only by universities and Korean authorities.",
+   "bn": "আমরা কাউন্সেলিং ও আবেদন সহায়তা দিই। ভর্তি ও ভিসার সিদ্ধান্ত শুধু ইউনিভার্সিটি ও কোরিয়ান কর্তৃপক্ষ নেয়।",
+   "ko": "상담과 지원 서비스를 제공하며 입학·비자 결정은 대학과 한국 당국이 합니다."
+  }
+ },
+ "apply": {
+  "title": {
+   "en": "How to apply with us",
+   "bn": "আমাদের সাথে কীভাবে আবেদন করবেন",
+   "ko": "지원 절차"
+  },
+  "sub": {
+   "en": "Eleven steps from first message to departure.",
+   "bn": "প্রথম মেসেজ থেকে যাত্রা পর্যন্ত ১১টি ধাপ।",
+   "ko": "첫 상담부터 출국까지 11단계."
+  },
+  "note": {
+   "en": "File opening is free. University application fee, tuition, translation and attestation costs are separate and paid directly or at cost.",
+   "bn": "ফাইল ওপেনিং ফ্রি। ইউনিভার্সিটির application fee, টিউশন, অনুবাদ ও attestation খরচ আলাদা।",
+   "ko": "파일 오픈은 무료이며 대학 지원비, 등록금, 번역·인증 비용은 별도입니다."
+  },
+  "steps": [
+   {
+    "t": {
+     "en": "Message us on WhatsApp",
+     "bn": "হোয়াটসঅ্যাপে মেসেজ করুন",
+     "ko": "WhatsApp 문의"
+    },
+    "d": {
+     "en": "Tell us your education and plan.",
+     "bn": "আপনার পড়াশোনা ও পরিকল্পনা জানান।",
+     "ko": "학력과 계획을 알려주세요."
+    }
+   },
+   {
+    "t": {
+     "en": "Free counselling",
+     "bn": "ফ্রি কাউন্সেলিং",
+     "ko": "무료 상담"
+    },
+    "d": {
+     "en": "We explain programs, cost and chances.",
+     "bn": "প্রোগ্রাম, খরচ ও সম্ভাবনা বুঝিয়ে দিই।",
+     "ko": "프로그램과 비용을 설명합니다."
+    }
+   },
+   {
+    "t": {
+     "en": "Profile check",
+     "bn": "প্রোফাইল যাচাই",
+     "ko": "프로필 확인"
+    },
+    "d": {
+     "en": "We review results, language and finances.",
+     "bn": "রেজাল্ট, ভাষা ও আর্থিক সামর্থ্য দেখা হয়।",
+     "ko": "성적, 어학, 재정 확인."
+    }
+   },
+   {
+    "t": {
+     "en": "Choose university",
+     "bn": "ইউনিভার্সিটি বাছাই",
+     "ko": "대학 선택"
+    },
+    "d": {
+     "en": "Your dream university first, or best match by result.",
+     "bn": "আপনার পছন্দের ইউনিভার্সিটি আগে, না মিললে রেজাল্ট অনুযায়ী সেরা বিকল্প।",
+     "ko": "희망 대학 우선, 아니면 성적에 맞는 대학."
+    }
+   },
+   {
+    "t": {
+     "en": "Free file opening",
+     "bn": "ফ্রি ফাইল ওপেনিং",
+     "ko": "무료 파일 오픈"
+    },
+    "hl": 1,
+    "d": {
+     "en": "Your file starts. No opening fee.",
+     "bn": "আপনার ফাইল শুরু হয়। কোনো ওপেনিং ফি নেই।",
+     "ko": "파일 오픈 비용 없음."
+    }
+   },
+   {
+    "t": {
+     "en": "Collect and check documents",
+     "bn": "ডকুমেন্ট সংগ্রহ ও যাচাই",
+     "ko": "서류 준비"
+    },
+    "d": {
+     "en": "We give you a checklist and review every paper.",
+     "bn": "চেকলিস্ট দিই এবং প্রতিটি কাগজ দেখে নিই।",
+     "ko": "체크리스트 제공 및 검토."
+    }
+   },
+   {
+    "t": {
+     "en": "Submit application",
+     "bn": "আবেদন জমা",
+     "ko": "지원서 제출"
+    },
+    "d": {
+     "en": "We apply to the university for you.",
+     "bn": "আপনার হয়ে ইউনিভার্সিটিতে আবেদন করি।",
+     "ko": "대학에 지원합니다."
+    }
+   },
+   {
+    "t": {
+     "en": "Admission result",
+     "bn": "ভর্তির ফলাফল",
+     "ko": "입학 결과"
+    },
+    "d": {
+     "en": "The university sends an offer or rejection.",
+     "bn": "ইউনিভার্সিটি অফার বা প্রত্যাখ্যান জানায়।",
+     "ko": "대학이 결과를 통보합니다."
+    }
+   },
+   {
+    "t": {
+     "en": "Pay tuition",
+     "bn": "টিউশন পরিশোধ",
+     "ko": "등록금 납부"
+    },
+    "d": {
+     "en": "Pay only as the official offer letter says.",
+     "bn": "অফিসিয়াল অফার লেটার অনুযায়ী পরিশোধ করুন।",
+     "ko": "합격 통지서에 따라 납부."
+    }
+   },
+   {
+    "t": {
+     "en": "Visa documents guidance",
+     "bn": "ভিসা ডকুমেন্ট গাইডেন্স",
+     "ko": "비자 서류 안내"
+    },
+    "d": {
+     "en": "We guide your file. The embassy decides.",
+     "bn": "ফাইল গোছাতে গাইড করি। সিদ্ধান্ত দূতাবাসের।",
+     "ko": "서류를 안내하며 결정은 대사관이 합니다."
+    }
+   },
+   {
+    "t": {
+     "en": "Pre-departure briefing",
+     "bn": "যাত্রা-পূর্ব গাইডেন্স",
+     "ko": "출국 전 안내"
+    },
+    "d": {
+     "en": "Housing, flight and arrival tips.",
+     "bn": "থাকার ব্যবস্থা, ফ্লাইট ও পৌঁছানোর পরামর্শ।",
+     "ko": "숙소, 항공, 도착 안내."
+    }
+   }
+  ]
+ },
+ "faq": [
+  {
+   "q": {
+    "en": "Is file opening really free?",
+    "bn": "ফাইল ওপেনিং কি সত্যিই ফ্রি?",
+    "ko": "파일 오픈은 정말 무료인가요?"
+   },
+   "a": {
+    "en": "Yes. University fees, translation and attestation costs are separate.",
+    "bn": "হ্যাঁ। ইউনিভার্সিটি ফি, অনুবাদ ও attestation খরচ আলাদা।",
+    "ko": "네. 대학 비용, 번역, 인증 비용은 별도입니다."
+   }
+  },
+  {
+   "q": {
+    "en": "Can you guarantee admission or a visa?",
+    "bn": "আপনারা কি ভর্তি বা ভিসার গ্যারান্টি দেন?",
+    "ko": "입학이나 비자를 보장하나요?"
+   },
+   "a": {
+    "en": "No. Nobody honest can. We improve your file and tell you the real chances.",
+    "bn": "না। কেউই সততার সাথে দিতে পারে না। আমরা ফাইল শক্তিশালী করি ও বাস্তব সম্ভাবনা জানাই।",
+    "ko": "아니요. 파일을 보완하고 현실적인 가능성을 알려드립니다."
+   }
+  },
+  {
+   "q": {
+    "en": "Can I apply to my dream university?",
+    "bn": "আমি কি আমার পছন্দের ইউনিভার্সিটিতে আবেদন করতে পারব?",
+    "ko": "희망 대학에 지원할 수 있나요?"
+   },
+   "a": {
+    "en": "Yes. We check your results first. If they do not fit, we suggest better options and apply elsewhere only if you agree.",
+    "bn": "হ্যাঁ। আগে রেজাল্ট যাচাই করি। না মিললে ভালো বিকল্প দেখাই, আপনি রাজি হলে তবেই অন্যত্র আবেদন করি।",
+    "ko": "네. 성적을 먼저 확인하고 맞지 않으면 대안을 제안합니다."
+   }
+  },
+  {
+   "q": {
+    "en": "Which language is needed?",
+    "bn": "কোন ভাষার দক্ষতা লাগে?",
+    "ko": "어학 요건은?"
+   },
+   "a": {
+    "en": "Language programs need no Korean. Degrees need TOPIK or English proof (IELTS etc.), depending on the program.",
+    "bn": "ভাষা কোর্সে কোরিয়ান জানা লাগে না। ডিগ্রিতে প্রোগ্রাম অনুযায়ী TOPIK বা ইংরেজি প্রমাণ (IELTS ইত্যাদি) লাগে।",
+    "ko": "어학연수는 한국어 불필요, 학위는 TOPIK 또는 영어 증빙이 필요합니다."
+   }
+  }
+ ],
+ "common": {
+  "bank": {
+   "en": "Bank balance: about BDT 13 to 15 lakh, or BDT 22 to 25 lakh, depending on the program (EAP / Masters)\nAccount maturity: 6 months or more\nFund maturity: 4 months\nBank statement and solvency certificate are both required\nAvoid sudden large deposits. They can look like borrowed money and hurt your visa\nKeep the source of funds documented (sponsor income or business papers)",
+   "bn": "ব্যাংক ব্যালেন্স: প্রোগ্রাম অনুযায়ী প্রায় ১৩ থেকে ১৫ লাখ টাকা, অথবা ২২ থেকে ২৫ লাখ টাকা (EAP / Masters)\nঅ্যাকাউন্টের maturity: ৬ মাস বা আরও বেশি\nFund maturity: ৪ মাস\nBank Statement ও Solvency Certificate দুটোই লাগবে\nহঠাৎ বড় অঙ্কের জমা এড়িয়ে চলুন, এটি ধার করা টাকা মনে হয় এবং ভিসায় ক্ষতি করে\nটাকার উৎসের কাগজ (স্পনসরের আয় বা ব্যবসার ডকুমেন্ট) গুছিয়ে রাখুন"
+  },
+  "docs": {
+   "en": "Valid passport (scan and photocopy)\nPassport-size photo: soft copy plus 5 hard copies\nStudent NID card (translated and notarized)\nStudent birth certificate (translated and notarized, then e-Apostille from the Ministry of Foreign Affairs)\nFather's NID card (translated and notarized)\nMother's NID card (translated and notarized)\nFamily certificate (translated and notarized)\nAll academic certificates and transcripts (e-Apostille from the Ministry of Foreign Affairs)\nBank documents: see the Bank statement section above (balance certificate, bank statement, solvency certificate)\nTIN certificate and tax return / e-Return for the last 2 years (sponsor)\nSponsor's trade licence, or employment certificate if the sponsor is a job holder\nAsset valuation / valuation of property\nSponsor annual income certificate, offline version (for example from the Union Parishad)\nIELTS or Cambridge certificate. If you do not have one, we arrange a test for you\nRecommendation letters, 2 copies (from your college or university)\nMedical (TB) certificate: needed later, not at the start",
+   "bn": "বৈধ পাসপোর্ট (স্ক্যান ও ফটোকপি)\nপাসপোর্ট সাইজ ছবি: সফট কপি ও হার্ড কপি ৫ পিস\nStudent NID কার্ড (ট্রান্সলেট ও নোটারী)\nStudent Birth Certificate (ট্রান্সলেট ও নোটারী, তারপর পররাষ্ট্র মন্ত্রণালয় থেকে e-Apostille)\nFather NID কার্ড (ট্রান্সলেট ও নোটারী)\nMother NID কার্ড (ট্রান্সলেট ও নোটারী)\nFamily Certificate (ট্রান্সলেট ও নোটারী)\nসব Academic Certificate ও Transcript (পররাষ্ট্র মন্ত্রণালয় থেকে e-Apostille)\nব্যাংক ডকুমেন্টস: উপরের ব্যাংক স্টেটমেন্ট সেকশন দেখুন (ব্যালেন্স সার্টিফিকেট, ব্যাংক স্টেটমেন্ট, solvency সার্টিফিকেট)\nTIN সার্টিফিকেট ও গত ২ বছরের Tax Return / e-Return (স্পনসরের)\nস্পনসরের Trade License, চাকরিজীবী হলে Employment Certificate\nAsset Valuation / সম্পত্তির মূল্যায়ন (Valuation of Property)\nস্পনসরের Annual Income Certificate, অফলাইন ভার্সন (যেমন ইউনিয়ন পরিষদ থেকে)\nIELTS / Cambridge সার্টিফিকেট। না থাকলে আমরা আপনার একটি টেস্ট নেব\nRecommendation Letter ২ কপি (কলেজ বা বিশ্ববিদ্যালয় থেকে)\nমেডিক্যাল (TB) সার্টিফিকেট: পরে লাগবে, শুরুতে নয়"
+  },
+  "att": {
+   "en": "Birth certificate and all academic certificates and transcripts need e-Apostille from the Ministry of Foreign Affairs, applied online through the mygov portal\nNID cards, family certificate: translate, then notarize\nMake several certified copies. Never send your only original unless asked\nRules can change, so we confirm the current process with you before you start",
+   "bn": "জন্মনিবন্ধন সনদ এবং সব Academic Certificate ও Transcript-এ পররাষ্ট্র মন্ত্রণালয় থেকে e-Apostille করাতে হবে, mygov পোর্টালে অনলাইনে আবেদন করে\nNID কার্ড ও Family Certificate: আগে ট্রান্সলেট, তারপর নোটারী\nকয়েক কপি certified copy রাখুন। চাওয়া না হলে একমাত্র আসল কাগজ পাঠাবেন না\nনিয়ম বদলাতে পারে, তাই শুরুর আগে বর্তমান প্রক্রিয়া আমরা আপনাকে নিশ্চিত করে জানাব"
+  }
+ },
+ "programs": {
+  "eap": {
+   "title": {
+    "en": "English for Academic Purposes",
+    "bn": "ইংরেজি ভিত্তিক প্রি-একাডেমিক কোর্স",
+    "ko": "EAP 영어 학업 준비 과정"
+   },
+   "intro": {
+    "en": "A preparation course taught in English before you start a degree in English. Good if you lack IELTS or want to build academic English.",
+    "bn": "ইংরেজিতে ডিগ্রি শুরুর আগের প্রস্তুতিমূলক কোর্স। IELTS না থাকলে বা একাডেমিক ইংরেজি শক্ত করতে চাইলে উপযোগী।",
+    "ko": "영어로 학위를 시작하기 전 준비 과정."
+   },
+   "intake": {
+    "en": "Usually March and September. Some universities add June or December.",
+    "bn": "সাধারণত মার্চ ও সেপ্টেম্বর। কিছু ইউনিভার্সিটিতে জুন বা ডিসেম্বরও থাকে।"
+   },
+   "deadline": {
+    "en": "Typically 2 to 4 months before the start. Many close earlier when seats fill.",
+    "bn": "সাধারণত শুরুর ২ থেকে ৪ মাস আগে। আসন পূর্ণ হলে অনেক সময় আগেই বন্ধ হয়।"
+   },
+   "elig": {
+    "en": "HSC (or equal) completed, often with a minimum result set by the university\nBasic English ability\nAvailable only at some universities. We confirm which",
+    "bn": "HSC (বা সমমান) পাস, অনেক ক্ষেত্রে ইউনিভার্সিটির ন্যূনতম রেজাল্ট লাগে\nমৌলিক ইংরেজি দক্ষতা\nশুধু কিছু ইউনিভার্সিটিতে আছে। কোনটিতে আছে আমরা জানাব"
+   },
+   "bank": {
+    "en": "Roughly USD 10,000 to 20,000 (about KRW 13M to 28M) depending on the university. Estimate only.",
+    "bn": "ইউনিভার্সিটি ভেদে আনুমানিক USD ১০,০০০ থেকে ২০,০০০ (প্রায় ১৩ থেকে ২৮ লাখ কোরিয়ান ওন)। শুধু আনুমানিক।"
+   },
+   "cost": {
+    "en": "Tuition per year: about KRW 5M to 9M (BDT 4.5 to 8 lakh). Application fee: about KRW 50,000 to 100,000 (BDT 4,500 to 9,000). Estimates only.",
+    "bn": "বার্ষিক টিউশন: প্রায় ৫০ লাখ থেকে ৯০ লাখ ওন (৪.৫ থেকে ৮ লাখ টাকা)। Application fee: প্রায় ৫০,০০০ থেকে ১,০০,০০০ ওন (৪,৫০০ থেকে ৯,০০০ টাকা)। শুধু আনুমানিক।"
+   },
+   "tips": {
+    "en": "Check the program is really offered in English\nDo not pay anyone before you see the official offer letter",
+    "bn": "প্রোগ্রামটি সত্যিই ইংরেজিতে হয় কি না যাচাই করুন\nঅফিসিয়াল অফার লেটার না দেখে কাউকে টাকা দেবেন না"
+   },
+   "updated": "2026-12"
+  },
+  "kap": {
+   "title": {
+    "en": "Korean for Academic Purposes",
+    "bn": "একাডেমিক কোরিয়ান ভাষা কোর্স",
+    "ko": "KAP 학문 목적 한국어"
+   },
+   "intro": {
+    "en": "Korean language study (D-4 visa) at a university language institute. It builds the Korean you need for a Korean-taught degree and TOPIK.",
+    "bn": "ইউনিভার্সিটির ভাষা ইনস্টিটিউটে কোরিয়ান ভাষা শেখা (D-4 ভিসা)। কোরিয়ান মাধ্যমের ডিগ্রি ও TOPIK-এর প্রস্তুতি হয়।",
+    "ko": "대학 어학원 한국어 과정(D-4 비자)."
+   },
+   "intake": {
+    "en": "Four terms a year: March, June, September and December (10 weeks each). Dates vary by university.",
+    "bn": "বছরে ৪টি টার্ম: মার্চ, জুন, সেপ্টেম্বর ও ডিসেম্বর (প্রতিটি ১০ সপ্তাহ)। তারিখ ইউনিভার্সিটি ভেদে আলাদা।"
+   },
+   "deadline": {
+    "en": "Usually 2 to 3 months before the term starts (for September, apply around June to July). Confirm the exact date.",
+    "bn": "সাধারণত টার্ম শুরুর ২ থেকে ৩ মাস আগে (সেপ্টেম্বরের জন্য জুন থেকে জুলাই)। সঠিক তারিখ নিশ্চিত করুন।"
+   },
+   "elig": {
+    "en": "HSC (or equal) completed, high school graduation required\nNo Korean needed to start\nGood academic record and a clear study plan help your visa",
+    "bn": "HSC (বা সমমান) পাস\nশুরুতে কোরিয়ান জানা লাগে না\nভালো একাডেমিক রেকর্ড ও পরিষ্কার স্টাডি প্ল্যান ভিসায় সাহায্য করে"
+   },
+   "bank": {
+    "en": "About KRW 8M to 10M (around USD 10,000) shown on a certificate, depending on the school. Some ask for 2 terms of fees. Estimate only.",
+    "bn": "স্কুল ভেদে প্রায় ৮০ লাখ থেকে ১ কোটি ওন (প্রায় USD ১০,০০০) সার্টিফিকেটে দেখাতে হয়। কিছু স্কুল ২ টার্মের ফি অনুযায়ী চায়। শুধু আনুমানিক।"
+   },
+   "cost": {
+    "en": "Tuition: about KRW 1.4M to 1.7M per 10-week term (BDT 1.2 to 1.5 lakh). Application fee: about KRW 50,000 to 100,000. Dormitory is extra. Estimates only.",
+    "bn": "টিউশন: প্রতি ১০ সপ্তাহের টার্মে প্রায় ১৪ লাখ থেকে ১৭ লাখ ওন (১.২ থেকে ১.৫ লাখ টাকা)। Application fee প্রায় ৫০,০০০ থেকে ১,০০,০০০ ওন। ডরমিটরি আলাদা। শুধু আনুমানিক।"
+   },
+   "tips": {
+    "en": "Visa is decided by the embassy, not the university\nA language program must run at a university institute, not a private academy\nApply for the visa within 30 days of your bank certificate date",
+    "bn": "ভিসার সিদ্ধান্ত দূতাবাসের, ইউনিভার্সিটির নয়\nভাষা কোর্স ইউনিভার্সিটির ইনস্টিটিউটে হতে হবে, প্রাইভেট একাডেমিতে নয়\nব্যাংক সার্টিফিকেটের তারিখ থেকে ৩০ দিনের মধ্যে ভিসার আবেদন করুন"
+   },
+   "updated": "2026-12"
+  },
+  "bachelors": {
+   "title": {
+    "en": "Bachelors",
+    "bn": "ব্যাচেলরস",
+    "ko": "학부 (학사)"
+   },
+   "intro": {
+    "en": "Four-year degrees (D-2 visa), taught in English or Korean depending on the program.",
+    "bn": "৪ বছরের ডিগ্রি (D-2 ভিসা), প্রোগ্রাম অনুযায়ী ইংরেজি বা কোরিয়ান মাধ্যমে।",
+    "ko": "4년제 학위 과정 (D-2 비자)."
+   },
+   "intake": {
+    "en": "Mainly March (spring) and September (fall).",
+    "bn": "প্রধানত মার্চ (স্প্রিং) ও সেপ্টেম্বর (ফল)।"
+   },
+   "deadline": {
+    "en": "Fall: about May to July. Spring: about October to December. Varies a lot. Confirm the exact date.",
+    "bn": "ফল: প্রায় মে থেকে জুলাই। স্প্রিং: প্রায় অক্টোবর থেকে ডিসেম্বর। অনেক ভিন্ন হয়। সঠিক তারিখ নিশ্চিত করুন।"
+   },
+   "elig": {
+    "en": "HSC (or equal), often with a minimum score (some universities ask around 70%)\nEnglish proof (IELTS etc.) for English-taught programs, or TOPIK for Korean-taught ones\nAdmission is competitive at top universities",
+    "bn": "HSC (বা সমমান), অনেক ক্ষেত্রে ন্যূনতম স্কোর লাগে (কিছু ইউনিভার্সিটি প্রায় ৭০% চায়)\nইংরেজি মাধ্যমে IELTS ইত্যাদি, কোরিয়ান মাধ্যমে TOPIK\nশীর্ষ ইউনিভার্সিটিতে প্রতিযোগিতা বেশি"
+   },
+   "bank": {
+    "en": "Often about USD 10,000 to 20,000 depending on the university. Estimate only.",
+    "bn": "ইউনিভার্সিটি ভেদে সাধারণত প্রায় USD ১০,০০০ থেকে ২০,০০০। শুধু আনুমানিক।"
+   },
+   "cost": {
+    "en": "Tuition per semester: about KRW 3.5M to 9M (BDT 3 to 8 lakh) depending on university and major. Application fee about KRW 50,000 to 150,000. Estimates only.",
+    "bn": "সেমিস্টার প্রতি টিউশন: ইউনিভার্সিটি ও বিষয় ভেদে প্রায় ৩৫ লাখ থেকে ৯০ লাখ ওন (৩ থেকে ৮ লাখ টাকা)। Application fee প্রায় ৫০,০০০ থেকে ১,৫০,০০০ ওন। শুধু আনুমানিক।"
+   },
+   "tips": {
+    "en": "Apply to several universities, not one\nScholarships are limited and competitive. Never count on one",
+    "bn": "একটি নয়, কয়েকটি ইউনিভার্সিটিতে আবেদন করুন\nস্কলারশিপ সীমিত ও প্রতিযোগিতামূলক। একটির ওপর নির্ভর করবেন না"
+   },
+   "updated": "2026-12"
+  },
+  "masters": {
+   "title": {
+    "en": "Masters",
+    "bn": "মাস্টার্স",
+    "ko": "석사"
+   },
+   "intro": {
+    "en": "Two-year graduate degrees (D-2 visa). Many are research based and taught in English.",
+    "bn": "২ বছরের গ্র্যাজুয়েট ডিগ্রি (D-2 ভিসা)। অনেক প্রোগ্রাম গবেষণাভিত্তিক ও ইংরেজি মাধ্যমে।",
+    "ko": "2년 석사 과정 (D-2 비자)."
+   },
+   "intake": {
+    "en": "March and September.",
+    "bn": "মার্চ ও সেপ্টেম্বর।"
+   },
+   "deadline": {
+    "en": "Fall: about April to June. Spring: about October to November. Confirm per university.",
+    "bn": "ফল: প্রায় এপ্রিল থেকে জুন। স্প্রিং: প্রায় অক্টোবর থেকে নভেম্বর। ইউনিভার্সিটি অনুযায়ী নিশ্চিত করুন।"
+   },
+   "elig": {
+    "en": "4-year Bachelor degree with a good CGPA\nEnglish proof or TOPIK\nA study plan and 2 recommendation letters; some labs ask for a professor's acceptance",
+    "bn": "ভালো CGPA-সহ ৪ বছরের ব্যাচেলর ডিগ্রি\nইংরেজি প্রমাণ বা TOPIK\nস্টাডি প্ল্যান ও ২টি সুপারিশপত্র; কিছু ল্যাবে অধ্যাপকের সম্মতি লাগে"
+   },
+   "bank": {
+    "en": "Often about USD 10,000 to 20,000, lower if you hold a scholarship. Estimate only.",
+    "bn": "সাধারণত প্রায় USD ১০,০০০ থেকে ২০,০০০, স্কলারশিপ থাকলে কম। শুধু আনুমানিক।"
+   },
+   "cost": {
+    "en": "Tuition per semester: about KRW 4M to 8M (BDT 3.5 to 7 lakh). Many universities offer partial scholarships. Estimates only.",
+    "bn": "সেমিস্টার প্রতি টিউশন: প্রায় ৪০ লাখ থেকে ৮০ লাখ ওন (৩.৫ থেকে ৭ লাখ টাকা)। অনেক ইউনিভার্সিটি আংশিক স্কলারশিপ দেয়। শুধু আনুমানিক।"
+   },
+   "tips": {
+    "en": "Contact a professor early for research programs\nCheck GKS and university scholarship deadlines, which are earlier than admission",
+    "bn": "গবেষণা প্রোগ্রামে আগেই অধ্যাপকের সাথে যোগাযোগ করুন\nGKS ও ইউনিভার্সিটি স্কলারশিপের deadline ভর্তির চেয়ে আগে, তাই আগেই দেখুন"
+   },
+   "updated": "2026-12"
+  },
+  "phd": {
+   "title": {
+    "en": "PhD",
+    "bn": "পিএইচডি",
+    "ko": "박사"
+   },
+   "intro": {
+    "en": "Doctoral study (D-2 visa), usually 3 to 4 years, built around a research lab and supervisor.",
+    "bn": "ডক্টরাল পড়াশোনা (D-2 ভিসা), সাধারণত ৩ থেকে ৪ বছর, ল্যাব ও সুপারভাইজার কেন্দ্রিক।",
+    "ko": "박사 과정 (D-2 비자)."
+   },
+   "intake": {
+    "en": "March and September.",
+    "bn": "মার্চ ও সেপ্টেম্বর।"
+   },
+   "deadline": {
+    "en": "Similar to Masters, often earlier. Confirm per university.",
+    "bn": "মাস্টার্সের মতো, অনেক সময় আরও আগে। ইউনিভার্সিটি অনুযায়ী নিশ্চিত করুন।"
+   },
+   "elig": {
+    "en": "Masters degree (some accept a strong Bachelor)\nResearch proposal and publications help a lot\nA supervisor who agrees to take you is usually essential",
+    "bn": "মাস্টার্স ডিগ্রি (কিছু ক্ষেত্রে শক্তিশালী ব্যাচেলর)\nরিসার্চ প্রপোজাল ও পাবলিকেশন অনেক সাহায্য করে\nসাধারণত একজন সুপারভাইজারের সম্মতি জরুরি"
+   },
+   "bank": {
+    "en": "Varies. Often lower when a lab stipend or scholarship is confirmed. Estimate only.",
+    "bn": "ভিন্ন হয়। ল্যাব স্টাইপেন্ড বা স্কলারশিপ নিশ্চিত থাকলে অনেক সময় কম। শুধু আনুমানিক।"
+   },
+   "cost": {
+    "en": "Tuition is often covered by scholarship or lab funding for strong candidates. Without funding, about KRW 4M to 8M per semester. Estimates only.",
+    "bn": "যোগ্য প্রার্থীদের টিউশন অনেক সময় স্কলারশিপ বা ল্যাব ফান্ডিংয়ে কভার হয়। ফান্ডিং ছাড়া সেমিস্টার প্রতি প্রায় ৪০ থেকে ৮০ লাখ ওন। শুধু আনুমানিক।"
+   },
+   "tips": {
+    "en": "Email professors with a short, specific proposal\nDo not accept an offer that asks you to pay a middleman for a supervisor",
+    "bn": "অধ্যাপকদের ছোট ও নির্দিষ্ট প্রস্তাব-সহ ইমেইল করুন\nসুপারভাইজারের জন্য মধ্যস্থতাকারীকে টাকা দিতে বলে এমন অফার নেবেন না"
+   },
+   "updated": "2026-12"
+  }
+ }
+}
