@@ -1,1 +1,0 @@
-{"rewrites":[{"source":"/((?!api/|admin|content\\.json|logo\\.png|app\\.js).*)","destination":"/index.html"},{"source":"/admin","destination":"/admin.html"}]}
